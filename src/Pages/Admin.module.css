@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.Container{
+    height: 100vh;
+    gap: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color:#222;
+      background-image: url("./images/galen-crout-zHgyrDmhGVo-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.Container p{
+    color: #fff;
+     font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 700;
+}
+
+.admincontainer{
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.admincontainer input{
+  height: 6vh;
+  width: 50vw;
+  color: #fff;
+  max-width: 240px;
+  font-size: larger;
+  border: none;
+  padding: 1rem;
+  border-radius: 0.3rem;
+  border: 1px solid #ffffff;
+  background-color: #222;
+}
+
+.admincontainer button{
+height: 6vh;
+width: 50vw;
+font-size: x-large;
+max-width:240px ;
+color: #fff;
+border: none;
+cursor: pointer;
+border-radius: 0.2rem;
+background: #0f766e;
+}

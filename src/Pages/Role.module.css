@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.Container{
+    height: 100vh;
+    gap: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color:#0f172a;
+    background-image: url("./images/galen-crout-zHgyrDmhGVo-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.Container p{
+    color: #ffffff;
+     font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 700;
+}
+
+.btn{
+    height: 6vh;
+    width: 70vw;
+    max-width: 240px;
+    cursor: pointer;
+    font-size: large;
+    font-weight: 700;
+    color: #f1f5f9;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: #0f766e;
+}
